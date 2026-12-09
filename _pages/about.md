@@ -9,9 +9,7 @@ profile:
   image: fardad.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Room 5004, SITE Building</p>
-    <p>800 King Edward</p>
-    <p>Ottawa, Ontario, Canada, K1N 6N5</p>
+    <p>Toronto, Ontario, Canada</p>
 
 news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
